@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thrive95 Tool – Sample</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="logo">T95</div>
+      <div>
+        <h1>Thrive95 Tool – Sample Site</h1>
+        <p class="sub">Static HTML/JS + FastAPI API endpoint (<code>/api/analyze</code>)</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Context</h2>
+      <div class="grid2">
+        <label>Country<input id="country" value="Zimbabwe" /></label>
+        <label>Review period<input id="period" value="Q2 2026" /></label>
+      </div>
+      <label>Cross-cutting risks / blockers
+        <textarea id="risks">Financing uncertainty and limited M&E capacity in districts; need clearer national coordination cadence.</textarea>
+      </label>
+      <label>Notes
+        <textarea id="notes">Completed as part of a multi-stakeholder review workshop.</textarea>
+      </label>
+      <div class="actions">
+        <button id="analyze">Generate analysis</button>
+        <button id="export" class="secondary">Export JSON</button>
+      </div>
+      <p class="hint">Tip: keep inputs at system/programme level—avoid personal data.</p>
+    </section>
+
+    <section class="card">
+      <h2>8 Pillars staging</h2>
+      <div id="pillars" class="pillars"></div>
+    </section>
+
+    <section class="card">
+      <h2>Output</h2>
+      <pre id="output" class="output">Fill in the staging and click “Generate analysis”.</pre>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Sample template – adapt branding/content to Thrive95.</span>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
